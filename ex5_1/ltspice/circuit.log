@@ -1,0 +1,31 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\tulad\study\eda\25EC01048_inv\ex5_1\ltspice\circuit.net
+Start Time: Sun Nov 15 16:05:31 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Instance "u2:M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "u4:M2": Length shorter than recommended for a level 1 MOSFET.
+C:\Users\tulad\study\eda\25EC01048_inv\ex5_1\ltspice\circuit.net(5): Missing value, assuming 0V @ DC.
+
+Vin in 0
+^^^^^^^^
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.139 seconds.
+Total iterations: 2729
+
+Files loaded:
+C:\Users\tulad\study\eda\25EC01048_inv\ex5_1\ltspice\circuit.net
+C:\Users\tulad\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\tulad\study\eda\25EC01048_inv\ex5_1\ltspice\2N7000.onsemi.lib
+C:\Users\tulad\study\eda\25EC01048_inv\ex5_1\ltspice\BS250.philips.lib
+
